@@ -3,17 +3,18 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/all";
 
-import { counterItems } from "../constants";
+import { counterItems } from "../constants/index";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const AnimatedCounter = () => {
-  const counterRef = useRef(null);
-  const countersRef = useRef([]);
+  const counterRef = useRef<HTMLDivElement>(null);
+  const countersRef = useRef<HTMLDivElement[]>([]);
 
   useGSAP(() => {
     countersRef.current.forEach((counter, index) => {
       const numberElement = counter.querySelector(".counter-number");
+      if (!numberElement) return;
       const item = counterItems[index];
 
       // Set initial value to 0
@@ -43,7 +44,11 @@ const AnimatedCounter = () => {
         {counterItems.map((item, index) => (
           <div
             key={index}
-            ref={(el) => el && (countersRef.current[index] = el)}
+            ref={(el) => {
+              if (el) {
+                countersRef.current[index] = el;
+              }
+            }}
             className="bg-zinc-900 rounded-lg p-10 flex flex-col justify-center"
           >
             <div className="counter-number text-white-50 text-5xl font-bold mb-2">
