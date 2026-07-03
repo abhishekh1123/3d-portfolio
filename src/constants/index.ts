@@ -1,6 +1,6 @@
 const navLinks = [
     {
-        name: "Work",
+        name: "Projects",
         link: "#work",
     },
     {
@@ -12,27 +12,27 @@ const navLinks = [
         link: "#skills",
     },
     {
-        name: "Testimonials",
-        link: "#testimonials",
+        name: "About",
+        link: "#about",
     },
 ];
 
 const words = [
-    { text: "Ideas", imgPath: "/images/ideas.svg" },
-    { text: "Concepts", imgPath: "/images/concepts.svg" },
-    { text: "Designs", imgPath: "/images/designs.svg" },
-    { text: "Code", imgPath: "/images/code.svg" },
-    { text: "Ideas", imgPath: "/images/ideas.svg" },
-    { text: "Concepts", imgPath: "/images/concepts.svg" },
-    { text: "Designs", imgPath: "/images/designs.svg" },
-    { text: "Code", imgPath: "/images/code.svg" },
+    { text: "AI Products", imgPath: "/images/ideas.svg" },
+    { text: "Web Apps", imgPath: "/images/code.svg" },
+    { text: "ML Models", imgPath: "/images/concepts.svg" },
+    { text: "IoT Systems", imgPath: "/images/designs.svg" },
+    { text: "AI Products", imgPath: "/images/ideas.svg" },
+    { text: "Web Apps", imgPath: "/images/code.svg" },
+    { text: "ML Models", imgPath: "/images/concepts.svg" },
+    { text: "IoT Systems", imgPath: "/images/designs.svg" },
 ];
 
 const counterItems = [
-    { value: 1, suffix: "+", label: "Years of Experience" },
-    { value: 5, suffix: "+", label: "Satisfied Clients" },
-    { value: 7, suffix: "+", label: "Completed Projects" },
-    { value: 3, suffix: "%", label: "Client Retention Rate" },
+    { value: 12, suffix: "+", label: "Projects Built" },
+    { value: 20, suffix: "+", label: "GitHub Repositories" },
+    { value: 25, suffix: "+", label: "Technologies Used" },
+    { value: 2, suffix: "", label: "Internships Completed" },
 ];
 
 const logoIconsList = [
@@ -74,41 +74,18 @@ const logoIconsList = [
 const abilities = [
     {
         imgPath: "/images/seo.png",
-        title: "Quality Focus",
-        desc: "Delivering high-quality results while maintaining attention to every detail.",
+        title: "Full-Stack Engineering",
+        desc: "Building complete systems from frontend interfaces to backend APIs, databases, and deployment pipelines.",
     },
     {
         imgPath: "/images/chat.png",
-        title: "Reliable Communication",
-        desc: "Keeping you updated at every step to ensure transparency and clarity.",
+        title: "AI & Machine Learning",
+        desc: "Developing intelligent systems using TensorFlow, Computer Vision, and deep learning for real-world applications.",
     },
     {
         imgPath: "/images/time.png",
-        title: "On-Time Delivery",
-        desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
-    },
-];
-
-const techStackImgs = [
-    {
-        name: "React Developer",
-        imgPath: "/images/logos/react.png",
-    },
-    {
-        name: "Python Developer",
-        imgPath: "/images/logos/python.svg",
-    },
-    {
-        name: "Backend Developer",
-        imgPath: "/images/logos/node.png",
-    },
-    {
-        name: "Interactive Developer",
-        imgPath: "/images/logos/three.png",
-    },
-    {
-        name: "Project Manager",
-        imgPath: "/images/logos/git.svg",
+        title: "Hardware + Software",
+        desc: "Creating end-to-end solutions that bridge hardware (ESP32, sensors) with software (web apps, ML models).",
     },
 ];
 
@@ -138,128 +115,173 @@ const techStackIcons = [
         rotation: [0, 0, 0],
     },
     {
-        name: "Project Manager",
+        name: "Version Control",
         modelPath: "/models/git-svg-transformed.glb",
         scale: 0.05,
         rotation: [0, -Math.PI / 4, 0],
     },
 ];
 
+const techCategories = [
+    {
+        category: "Languages",
+        items: ["JavaScript", "TypeScript", "Python", "C++", "SQL"],
+    },
+    {
+        category: "Frontend",
+        items: ["React", "Tailwind CSS", "Three.js", "Framer Motion"],
+    },
+    {
+        category: "Backend",
+        items: ["Node.js", "Express.js", "FastAPI", "REST APIs", "Socket.IO"],
+    },
+    {
+        category: "Databases",
+        items: ["MongoDB", "SQL"],
+    },
+    {
+        category: "AI / ML",
+        items: [
+            "TensorFlow",
+            "OpenCV",
+            "NumPy",
+            "Pandas",
+            "Scikit-Learn",
+            "Deep Learning",
+            "Computer Vision",
+        ],
+    },
+    {
+        category: "Hardware / IoT",
+        items: ["ESP32", "MPU6050", "Flex Sensors"],
+    },
+    {
+        category: "Dev Tools",
+        items: ["Git", "GitHub", "Postman", "VS Code"],
+    },
+];
+
 const expCards = [
     {
-        review: "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
+        review: "Built real-time hand gesture recognition systems using TensorFlow, achieving approximately 90–93% recognition accuracy through optimized preprocessing and hyperparameter tuning.",
         imgPath: "/images/exp1.png",
         logoPath: "/images/logo1.png",
-        title: "Frontend Developer",
-        date: "January 2023 - Present",
+        title: "AI/ML Intern",
+        date: "June 2025 – July 2025",
         responsibilities: [
-            "Developed and maintained user-facing features for the Hostinger website.",
-            "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-            "Optimized web applications for maximum speed and scalability.",
+            "Built real-time hand gesture recognition systems using TensorFlow.",
+            "Worked with object detection pipelines for gesture classification.",
+            "Optimized machine learning models through preprocessing and hyperparameter tuning.",
+            "Achieved approximately 90–93% recognition accuracy.",
+            "Presented research findings and technical documentation.",
         ],
     },
     {
-        review: "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
+        review: "Developed CNN-based image classification models and OpenCV preprocessing pipelines, improving model performance through data augmentation and rigorous evaluation.",
         imgPath: "/images/exp2.png",
-        logoPath: "/images/logo2.png",
-        title: "Full Stack Developer",
-        date: "June 2020 - December 2023",
+        logoPath: "/images/logo1.png",
+        title: "AI & Machine Learning Research Intern",
+        date: "July 2024 – August 2024",
         responsibilities: [
-            "Led the development of Docker's web applications, focusing on scalability.",
-            "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-            "Contributed to open-source projects that were used with the Docker ecosystem.",
-        ],
-    },
-    {
-        review: "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-        imgPath: "/images/exp3.png",
-        logoPath: "/images/logo3.png",
-        title: "React Native Developer",
-        date: "March 2019 - May 2020",
-        responsibilities: [
-            "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-            "Improved app performance and user experience through code optimization and testing.",
-            "Coordinated with the product team to implement features based on feedback.",
+            "Built CNN-based image classification models.",
+            "Developed OpenCV preprocessing pipelines for data preparation.",
+            "Improved model performance using data augmentation techniques.",
+            "Evaluated models using Accuracy, Precision, Recall, and Confusion Matrix.",
         ],
     },
 ];
 
-const expLogos = [
+const educationItems = [
     {
-        name: "logo1",
-        imgPath: "/images/logo1.png",
-    },
-    {
-        name: "logo2",
-        imgPath: "/images/logo2.png",
-    },
-    {
-        name: "logo3",
-        imgPath: "/images/logo3.png",
+        degree: "Bachelor of Technology",
+        field: "Computer Science Engineering",
+        institution: "Assam Royal Global University",
+        period: "2022 – 2026",
+        cgpa: "7.82",
     },
 ];
 
-const testimonials = [
+const projectsData = [
     {
-        name: "Esther Howard",
-        mentions: "@estherhoward",
-        review:
-            "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-        imgPath: "/images/client1.png",
+        title: "Sign Language Translation System",
+        description:
+            "A complete end-to-end Indian Sign Language translation platform powered by a dual-hand smart glove, ESP32 sensors, machine learning, and a real-time MERN web application.",
+        tags: [
+            "ESP32",
+            "TensorFlow",
+            "CNN + LSTM",
+            "FastAPI",
+            "React",
+            "Socket.IO",
+            "Node.js",
+        ],
+        imgPath: "/images/project1.png",
+        github: "#",
+        live: "",
+        featured: true,
     },
     {
-        name: "Wade Warren",
-        mentions: "@wadewarren",
-        review:
-            "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-        imgPath: "/images/client3.png",
+        title: "LinkedIn Clone",
+        description:
+            "Modern MERN Stack social networking platform featuring authentication, user profiles, posts, and responsive UI.",
+        tags: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+        imgPath: "/images/project2.png",
+        github: "https://github.com/abhishekh1123/LinkedIn-Clone",
+        live: "#",
+        featured: false,
     },
     {
-        name: "Guy Hawkins",
-        mentions: "@guyhawkins",
-        review:
-            "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-        imgPath: "/images/client2.png",
+        title: "Decentralized Test Preparation",
+        description:
+            "Blockchain-based learning platform built using React, Solidity, and Arbitrum Sepolia where students earn tokens for completing educational activities.",
+        tags: ["React", "Solidity", "Arbitrum Sepolia", "Blockchain", "Web3"],
+        imgPath: "/images/project3.png",
+        github: "https://github.com/abhishekh1123/Decentralized-Test-Preparation",
+        live: "",
+        featured: false,
     },
     {
-        name: "Marvin McKinney",
-        mentions: "@marvinmckinney",
-        review:
-            "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
-        imgPath: "/images/client5.png",
-    },
-    {
-        name: "Floyd Miles",
-        mentions: "@floydmiles",
-        review:
-            "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-        imgPath: "/images/client4.png",
-    },
-    {
-        name: "Albert Flores",
-        mentions: "@albertflores",
-        review:
-            "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-        imgPath: "/images/client6.png",
+        title: "AI/ML Gesture Recognition",
+        description:
+            "Computer vision project developed during internship using TensorFlow Object Detection and OpenCV for real-time gesture classification.",
+        tags: ["TensorFlow", "OpenCV", "Python", "Computer Vision"],
+        imgPath: "/images/exp1.png",
+        github: "#",
+        live: "",
+        featured: false,
     },
 ];
+
+const aboutContent = {
+    paragraphs: [
+        "I am a Computer Science graduate from India with a strong passion for software engineering, artificial intelligence, and building products that solve real-world problems.",
+        "My journey into development started with curiosity about how technology impacts everyday life, and it quickly evolved into a passion for designing scalable applications, intelligent systems, and interactive user experiences.",
+        "I enjoy working across the entire software stack—from frontend interfaces to backend architectures, APIs, databases, and machine learning models. My favorite projects combine hardware and software, allowing me to build complete end-to-end systems rather than isolated applications.",
+        "Beyond coding, I document my journey on YouTube and Instagram, sharing my progress as I work toward becoming a Software Development Engineer. I believe continuous learning, building consistently, and sharing knowledge are the best ways to grow as an engineer.",
+        "Currently I am looking for Software Development Engineer opportunities where I can contribute, learn from experienced engineers, and build impactful software.",
+    ],
+};
 
 const socialImgs = [
     {
-        name: "insta",
-        imgPath: "/images/insta.png",
-    },
-    {
-        name: "fb",
-        imgPath: "/images/fb.png",
-    },
-    {
-        name: "x",
-        imgPath: "/images/x.png",
+        name: "github",
+        imgPath: "/images/github.png",
+        link: "https://github.com/abhishekh1123",
     },
     {
         name: "linkedin",
         imgPath: "/images/linkedin.png",
+        link: "https://linkedin.com/in/abhishekh-kumar-9459b6200",
+    },
+    {
+        name: "x",
+        imgPath: "/images/x.png",
+        link: "https://x.com/abhishekh_1",
+    },
+    {
+        name: "insta",
+        imgPath: "/images/insta.png",
+        link: "https://www.instagram.com/abhishekh.kumar_11/",
     },
 ];
 
@@ -269,10 +291,11 @@ export {
     logoIconsList,
     counterItems,
     expCards,
-    expLogos,
-    testimonials,
     socialImgs,
     techStackIcons,
-    techStackImgs,
+    techCategories,
     navLinks,
+    educationItems,
+    projectsData,
+    aboutContent,
 };

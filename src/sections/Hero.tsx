@@ -28,7 +28,7 @@ const Hero = () => {
                         <div className="flex flex-col gap-7">
                             <div className="hero-text">
                                 <h1>
-                                    Shaping
+                                    Building
                                     <span className="slide">
                                         <span className="wrapper">
                                             {words.map((word, index) => (
@@ -38,7 +38,7 @@ const Hero = () => {
                                                 >
                                                     <img
                                                         src={word.imgPath}
-                                                        alt="person"
+                                                        alt={word.text}
                                                         className="xl:size-12 md:size-10 size-7 md:p-2 p-1 rounded-full bg-white-50"
                                                     />
                                                     <span>{word.text}</span>
@@ -47,20 +47,37 @@ const Hero = () => {
                                         </span>
                                     </span>
                                 </h1>
-                                <h1>into Real Projects</h1>
-                                <h1>that Deliver Results</h1>
+                                <h1>& Scalable Software</h1>
+                                <h1>that Solves Real Problems</h1>
                             </div>
 
-                            <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-                                Hi, I’m Abhishekh, a developer based in India with a passion for
-                                code.
+                            <p className="text-white-50 md:text-xl relative z-10 pointer-events-none max-w-2xl">
+                                Final-year Computer Science graduate passionate about
+                                building full-stack applications, AI/ML systems, and
+                                real-world software that solves meaningful problems.
                             </p>
 
-                            <Button
-                                text="See My Work"
-                                className="md:w-80 md:h-16 w-60 h-12"
-                                id="counter"
-                            />
+                            <div className="flex gap-4 items-center">
+                                <Button
+                                    text="See My Work"
+                                    className="md:w-80 md:h-16 w-60 h-12"
+                                    id="counter"
+                                />
+                                <a
+                                    href="/images/resume.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="cta-wrapper md:w-80 md:h-16 w-60 h-12"
+                                >
+                                    <div className="cta-button group">
+                                        <div className="bg-circle" />
+                                        <p className="text">Download Resume</p>
+                                        <div className="arrow-wrapper">
+                                            <img src="/images/arrow-down.svg" alt="download" />
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
                         </div>
                     </header>
                     {/* RIGHT: 3D Model or Visual */}
