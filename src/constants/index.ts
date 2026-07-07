@@ -167,6 +167,7 @@ const expCards = [
         imgPath: "/images/exp1.png",
         logoPath: "/images/logo1.png",
         title: "AI/ML Intern",
+        company: "National Institute of Electronics and Information Technology (NIELIT)",
         date: "June 2025 – July 2025",
         responsibilities: [
             "Built real-time hand gesture recognition systems using TensorFlow.",
@@ -181,6 +182,7 @@ const expCards = [
         imgPath: "/images/exp2.png",
         logoPath: "/images/logo1.png",
         title: "AI & Machine Learning Research Intern",
+        company: "NIELIT",
         date: "July 2024 – August 2024",
         responsibilities: [
             "Built CNN-based image classification models.",
@@ -265,7 +267,7 @@ const aboutContent = {
 const socialImgs = [
     {
         name: "github",
-        imgPath: "/images/github.png",
+        imgPath: "/images/github.svg",
         link: "https://github.com/abhishekh1123",
     },
     {

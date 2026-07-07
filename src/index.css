@@ -155,6 +155,22 @@ section {
         }
       }
     }
+
+    .mobile-menu {
+      @apply absolute top-full left-0 w-full bg-black-100 border-t border-black-50 py-8 px-5;
+
+      ul {
+        @apply flex flex-col items-center gap-6;
+
+        li {
+          @apply text-white-50 text-lg;
+
+          a {
+            @apply transition-colors duration-300 hover:text-white;
+          }
+        }
+      }
+    }
   }
 
   .app-showcase {

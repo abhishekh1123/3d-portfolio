@@ -96,15 +96,15 @@ const Experience = () => {
     >
       <div className="w-full h-full md:px-20 px-5">
         <TitleHeader
-          title="Professional Work Experience"
-          sub="💼 My Career Overview"
+          title="Internship Experience"
+          sub="💼 Where I've Contributed"
         />
         <div className="mt-32 relative">
           <div className="relative z-50 xl:space-y-32 space-y-10">
-            {expCards.map((card) => (
+            {expCards.map((card, index) => (
               <div key={card.title} className="exp-card-wrapper">
                 <div className="xl:w-2/6">
-                  <GlowCard card={card}>
+                  <GlowCard card={card} index={index}>
                     <div>
                       <img src={card.imgPath} alt="exp-img" />
                     </div>
@@ -121,7 +121,10 @@ const Experience = () => {
                         <img src={card.logoPath} alt="logo" />
                       </div>
                       <div>
-                        <h1 className="font-semibold text-3xl">{card.title}</h1>
+                        <h3 className="font-semibold text-3xl">{card.title}</h3>
+                        <p className="text-blue-50 text-lg mt-1">
+                          {card.company}
+                        </p>
                         <p className="my-5 text-white-50">
                           🗓️&nbsp;{card.date}
                         </p>
